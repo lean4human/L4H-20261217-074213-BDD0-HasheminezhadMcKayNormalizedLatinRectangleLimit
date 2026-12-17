@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-074213-BDD0-HasheminezhadMcKayNormalizedLatinRectangleLimit",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "c079444a53afc884ad4258a3fa51ae1784d7e14b20ad624064ed92d04679a6ec",
+      "source": {
+        "revision": "383b88a2c76f7edd2d43b311172d9088a19f4fb2",
+        "path": "README.md",
+        "sha256": "3b85854f4bbbfab23c416c04c0e98b5aac8e358cd2821f18bd7244d5c5b45a9d",
+        "authors": [
+          "Daniel Alex Mineev",
+          "Devin"
+        ],
+        "locator": "Fixed December 2026 version, p. 2, Theorem 1.1 and Section 1.1. The uniform asymptotic through one missing row and the logarithmic comparison with the Hasheminezhad–McKay normalizer give the pointwise limit on the closed unit interval.",
+        "prior_credit": "Mahdieh Hasheminezhad and Brendan D. McKay suggested the continuous profile in their discussion of Figure 1. Dilan Steven Mejia independently identified the exponential profile and proved the asymptotic for positive heights up to any fixed fraction of the width strictly below one. The Mineev–Devin result also covers the height one below a square. The empty rectangle gives the zero endpoint directly."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $F(n,k)$ count the labelled $k\\times n$ Latin rectangles. For integers $n\\ge 2$ and $0\\le k\\le n-1$, write $R_0(n,k)$ for the Hasheminezhad–McKay normalizer at densities $1-k/n$ and $k$ copies of $1/n$.\n\n$$\nR_0(n,k)=(n!)^k\n\\left(\\frac{n!}{(n-k)!}\\right)^{2n}\n\\frac{((n-k)n)!}{(n^2)!}\n\\left(1-\\frac1n\\right)^{k(n-1)/2}.\n$$\n\nFor every fixed real $x\\in[0,1]$, set $k_n=\\lfloor x(n-1)\\rfloor$. Prove the pointwise limit\n\n$$\n\\lim_{\\substack{n\\to\\infty\\\\ n\\in\\mathbb{N}}}\n\\frac{F(n,k_n)}{R_0(n,k_n)}\n=\\exp\\!\\left(\\frac{x}{12}\\right).\n$$",
+          "title": "Pointwise limit of the Hasheminezhad–McKay normalized count of Latin rectangles",
+          "value": "The profile gives the exact multiplicative correction to the original normalizer at every fixed proportion, including the Latin-square endpoint."
+        },
+        "zh": {
+          "statement": "记 $F(n,k)$ 为有标号的 $k\\times n$ 拉丁矩形数目。对整数 $n\\ge 2$ 和 $0\\le k\\le n-1$，用 $R_0(n,k)$ 表示 Hasheminezhad–McKay 公式在密度分别为 $1-k/n$ 和 $k$ 个 $1/n$ 时的归一化因子。\n\n$$\nR_0(n,k)=(n!)^k\n\\left(\\frac{n!}{(n-k)!}\\right)^{2n}\n\\frac{((n-k)n)!}{(n^2)!}\n\\left(1-\\frac1n\\right)^{k(n-1)/2}.\n$$\n\n对每个固定的实数 $x\\in[0,1]$，令 $k_n=\\lfloor x(n-1)\\rfloor$。证明下列逐点极限。\n\n$$\n\\lim_{\\substack{n\\to\\infty\\\\ n\\in\\mathbb{N}}}\n\\frac{F(n,k_n)}{R_0(n,k_n)}\n=\\exp\\!\\left(\\frac{x}{12}\\right).\n$$",
+          "title": "Hasheminezhad–McKay 归一化拉丁矩形计数的逐点极限",
+          "value": "该极限函数给出每个固定行数比例下原归一化因子的精确乘法修正，并覆盖拉丁方端点。"
+        }
+      }
+    }
+  }
 }
